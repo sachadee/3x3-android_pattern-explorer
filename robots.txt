@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sachadee.github.io/3x3-pattern-explorer/sitemap.xml
+Sitemap: https://sachadee.github.io/3x3-android_pattern-explorer/sitemap.xml
