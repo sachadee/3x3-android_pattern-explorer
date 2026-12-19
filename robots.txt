@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sachadee.github.io/3x3-pattern-explorer/sitemap.xml
