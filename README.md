@@ -12,6 +12,10 @@ An interactive, mobile-friendly gallery of **389,112 valid Android-style 3×3 do
 - Jump to a gallery page or choose a random page
 - Indexed pattern generation without storing all patterns in memory
 
+
+![](/images/pattern.jpg) ![](/images/pattern2.jpg)
+
+
 ## Run locally
 
 Download or clone this repository and open `index.html` in a modern browser. No server or installation is required.
