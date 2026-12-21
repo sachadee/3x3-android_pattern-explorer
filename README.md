@@ -1,5 +1,4 @@
 # 3×3 Pattern Explorer 
-https://sachadee.github.io/3x3-android_pattern-explorer/
 
 An interactive, mobile-friendly gallery of **389,112 valid Android-style 3×3 dot patterns explorer**, from 4 through 9 dots. Built with HTML, CSS, SVG, and vanilla JavaScript. No dependencies or build step.
 
@@ -17,13 +16,13 @@ An interactive, mobile-friendly gallery of **389,112 valid Android-style 3×3 do
 
 Download or clone this repository and open `index.html` in a modern browser. No server or installation is required.
 
-## Publish on GitHub Pages
+## Live Demo
 
-1. Create a public GitHub repository named `3x3-pattern-explorer`.
-2. Upload the contents of this project to the repository root (including `.github/workflows/deploy.yml`).
-3. In **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source.
-4. Push to the `main` branch. The included workflow deploys the static site.
-5. The site will be available at `https://YOUR-USERNAME.github.io/3x3-pattern-explorer/` after a successful deployment.
+https://sachadee.github.io/3x3-android_pattern-explorer/
+
+## Google pageSpeed Insights
+
+https://pagespeed.web.dev/analysis/https-sachadee-github-io-3x3-android_pattern-explorer/5mt0zq3shrdk2xl93715xk?utm_source=search_console&form_factor=mobile&hl=fr
 
 ## Pattern rules
 
